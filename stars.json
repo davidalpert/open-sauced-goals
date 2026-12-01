@@ -1,9 +1,9 @@
 [
   {
     "full_name": "nektos/act",
-    "stargazers_count": 72810,
-    "open_issues_count": 303,
-    "forks_count": 2123
+    "stargazers_count": 72850,
+    "open_issues_count": 306,
+    "forks_count": 2128
   },
   {
     "full_name": "jenkinsci/statistics-gatherer-plugin",
@@ -25,8 +25,8 @@
   },
   {
     "full_name": "Fody/NullGuard",
-    "stargazers_count": 681,
-    "open_issues_count": 0,
+    "stargazers_count": 680,
+    "open_issues_count": 2,
     "forks_count": 52
   },
   {
@@ -45,7 +45,7 @@
     "full_name": "haacked/seegit",
     "stargazers_count": 521,
     "open_issues_count": 11,
-    "forks_count": 104
+    "forks_count": 103
   },
   {
     "full_name": "davidalpert/NAntFTPTask",
