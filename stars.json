@@ -1,9 +1,9 @@
 [
   {
     "full_name": "nektos/act",
-    "stargazers_count": 72957,
-    "open_issues_count": 311,
-    "forks_count": 2148
+    "stargazers_count": 72982,
+    "open_issues_count": 314,
+    "forks_count": 2153
   },
   {
     "full_name": "jenkinsci/statistics-gatherer-plugin",
@@ -26,7 +26,7 @@
   {
     "full_name": "Fody/NullGuard",
     "stargazers_count": 680,
-    "open_issues_count": 0,
+    "open_issues_count": 1,
     "forks_count": 52
   },
   {
@@ -97,7 +97,7 @@
   },
   {
     "full_name": "sublimehq/Vintage",
-    "stargazers_count": 584,
+    "stargazers_count": 582,
     "open_issues_count": 94,
     "forks_count": 75
   },
